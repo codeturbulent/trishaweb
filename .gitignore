@@ -1,6 +1,7 @@
 node_modules/
 .DS_Store
 *.log
+.taste-skill/
 
 # skills:start
 /.agents/skills/design-taste-frontend

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175" width="260" height="175" role="img" aria-label="Circular venue pavilion cutout placeholder">
+  <!-- Thick cream die-cut border -->
+  <path d="M18,154 L18,92 C18,62 66,42 130,42 C194,42 242,62 242,92 L242,154 Z"
+        fill="#F3E5CE" stroke="#F3E5CE" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Upper domed roof -->
+  <ellipse cx="130" cy="64" rx="76" ry="19" fill="#E6D8C0" stroke="#1F1B18" stroke-width="2.2"/>
+  <path d="M68,60 C78,42 104,33 130,33 C156,33 182,42 192,60" fill="#F3E5CE" stroke="#1F1B18" stroke-width="2"/>
+  <ellipse cx="130" cy="60" rx="50" ry="10" fill="none" stroke="#C9A96E" stroke-width="1.5"/>
+  <!-- Curved glass rotunda drum -->
+  <path d="M26,88 L26,148 C26,158 72,165 130,165 C188,165 234,158 234,148 L234,88 C234,98 188,106 130,106 C72,106 26,98 26,88 Z"
+        fill="#2C3E4A" stroke="#1F1B18" stroke-width="2.4"/>
+  <!-- Highlight band -->
+  <path d="M26,88 C26,74 72,64 130,64 C188,64 234,74 234,88 C234,102 188,110 130,110 C72,110 26,102 26,88 Z"
+        fill="#415B6C" stroke="#1F1B18" stroke-width="2"/>
+  <!-- Facade mullions -->
+  <g stroke="#F3E5CE" stroke-width="1.5" opacity="0.72">
+    <line x1="56" y1="100" x2="56" y2="155"/>
+    <line x1="88" y1="106" x2="88" y2="161"/>
+    <line x1="130" y1="110" x2="130" y2="165"/>
+    <line x1="172" y1="106" x2="172" y2="161"/>
+    <line x1="204" y1="100" x2="204" y2="155"/>
+    <path d="M26,126 C64,136 196,136 234,126" fill="none"/>
+  </g>
+  <!-- Placeholder label band -->
+  <rect x="70" y="114" width="120" height="24" rx="4" fill="#F3E5CE" stroke="#6E1423" stroke-width="1.8"/>
+  <text x="130" y="130" text-anchor="middle" fill="#6E1423" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.08em">[VENUE CUTOUT]</text>
+</svg>

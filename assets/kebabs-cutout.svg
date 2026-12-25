@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280" width="260" height="280" role="img" aria-label="Awadhi kebabs and roomali roti street food cutout placeholder">
+  <!-- Thick cream die-cut contour -->
+  <path d="M52,36 C82,22 146,42 184,90 C216,130 232,188 214,228 C196,264 114,268 68,242 C24,218 18,166 28,128 C34,92 22,52 52,36 Z"
+        fill="#F3E5CE" stroke="#F3E5CE" stroke-width="18" stroke-linejoin="round"/>
+  <!-- Deep green banana/paan leaf base -->
+  <path d="M36,156 C52,130 112,138 158,170 C196,196 206,226 196,238 C164,254 90,248 48,214 C24,194 24,174 36,156 Z"
+        fill="#35583A" stroke="#1F1B18" stroke-width="2.4"/>
+  <path d="M40,164 C90,180 148,208 190,234" fill="none" stroke="#6E9A6C" stroke-width="1.6" opacity="0.6"/>
+  <!-- Foil tray rim -->
+  <path d="M58,202 Q132,262 204,218 L194,244 Q130,270 52,226 Z"
+        fill="#D6D2CA" stroke="#1F1B18" stroke-width="2"/>
+  <path d="M74,212 L86,238 M108,226 L112,250 M144,230 L142,252 M176,222 L170,244"
+        stroke="#8F8A82" stroke-width="1.4" opacity="0.7"/>
+  <!-- Folded roomali roti flatbread -->
+  <path d="M44,50 C78,34 128,46 146,84 L118,186 C80,192 48,164 40,118 Z"
+        fill="#F7EBD3" stroke="#1F1B18" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Char spots on flatbread -->
+  <ellipse cx="70" cy="88" rx="9" ry="5" fill="#C9995A" opacity="0.5" transform="rotate(-18 70 88)"/>
+  <ellipse cx="110" cy="118" rx="11" ry="6" fill="#A9743E" opacity="0.35" transform="rotate(14 110 118)"/>
+  <!-- Stacked triangle roti folds at base -->
+  <path d="M58,194 L118,158 L166,192 L120,232 Z" fill="#EFE0C2" stroke="#1F1B18" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M88,208 L142,172 L188,206 L138,236 Z" fill="#F8EED8" stroke="#1F1B18" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="118" cy="204" r="3" fill="#B68A52" opacity="0.5"/>
+  <circle cx="144" cy="212" r="2.6" fill="#B68A52" opacity="0.45"/>
+  <!-- Brass skewer 1 + seekh kebab -->
+  <g transform="rotate(18 118 112)">
+    <line x1="88" y1="22" x2="112" y2="176" stroke="#1F1B18" stroke-width="4" stroke-linecap="round"/>
+    <rect x="86" y="64" width="22" height="94" rx="11" fill="#8C3B22" stroke="#1F1B18" stroke-width="2.4"/>
+    <path d="M89,80 Q97,86 106,80 M89,98 Q97,104 106,98 M89,116 Q97,122 106,116 M89,134 Q97,140 106,134"
+          fill="none" stroke="#C97E3B" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="94" cy="90" r="2" fill="#2A1208"/>
+    <circle cx="101" cy="126" r="2.2" fill="#2A1208"/>
+  </g>
+  <!-- Brass skewer 2 + seekh kebab -->
+  <g transform="rotate(34 152 126)">
+    <line x1="126" y1="28" x2="148" y2="188" stroke="#1F1B18" stroke-width="4" stroke-linecap="round"/>
+    <rect x="122" y="70" width="24" height="98" rx="12" fill="#A04B25" stroke="#1F1B18" stroke-width="2.4"/>
+    <path d="M125,86 Q134,93 144,86 M125,105 Q134,112 144,105 M125,124 Q134,131 144,124 M125,143 Q134,150 144,143"
+          fill="none" stroke="#E0A14A" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="132" cy="116" r="2.2" fill="#2A1208"/>
+    <circle cx="138" cy="148" r="2" fill="#2A1208"/>
+  </g>
+  <!-- Red onion & chili garnish ribbons -->
+  <path d="M98,64 Q112,50 126,64" fill="none" stroke="#6E1423" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M120,76 Q136,60 148,74" fill="none" stroke="#A61D30" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="134" cy="186" rx="11" ry="6" fill="#A61D30" stroke="#F3E5CE" stroke-width="1.6"/>
+  <!-- Mint leaves -->
+  <path d="M62,158 C56,144 74,138 82,150 C74,160 68,162 62,158 Z" fill="#4C8244" stroke="#1F1B18" stroke-width="1.5"/>
+  <path d="M156,162 C164,148 180,154 176,168 C166,170 160,168 156,162 Z" fill="#4C8244" stroke="#1F1B18" stroke-width="1.5"/>
+  <!-- Lime wedge -->
+  <path d="M168,196 L196,192 A16,16 0 0,1 178,214 Z" fill="#C9D65A" stroke="#1F1B18" stroke-width="1.8"/>
+  <!-- Small vintage corner label -->
+  <g transform="translate(52,240) rotate(-7)">
+    <rect x="-2" y="-12" width="112" height="19" rx="3" fill="#6E1423" stroke="#F3E5CE" stroke-width="1.5"/>
+    <text x="54" y="1" text-anchor="middle" fill="#F3E5CE" font-family="system-ui, sans-serif" font-size="9" font-weight="800" letter-spacing="0.08em">AWADHI CUTOUT</text>
+  </g>
+</svg>

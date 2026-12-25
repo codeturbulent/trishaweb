@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 210" width="180" height="210" role="img" aria-label="Placeholder institution crest emblem">
+  <g transform="translate(90,105)">
+    <!-- Thick cream die-cut sticker border -->
+    <path d="M-56,-76 L56,-76 C64,-76 68,-70 68,-62 L68,20 C68,58 34,82 0,94 C-34,82 -68,58 -68,20 L-68,-62 C-68,-70 -64,-76 -56,-76 Z"
+          fill="#F3E5CE" stroke="#F3E5CE" stroke-width="14" stroke-linejoin="round"/>
+    <!-- Maroon shield body -->
+    <path d="M-54,-70 L54,-70 C59,-70 62,-66 62,-60 L62,18 C62,52 30,74 0,85 C-30,74 -62,52 -62,18 L-62,-60 C-62,-66 -59,-70 -54,-70 Z"
+          fill="#6E1423"/>
+    <!-- Antique gold inner frame -->
+    <path d="M-46,-62 L46,-62 C50,-62 53,-59 53,-54 L53,16 C53,45 25,65 0,75 C-25,65 -53,45 -53,16 L-53,-54 C-53,-59 -50,-62 -46,-62 Z"
+          fill="none" stroke="#C9A96E" stroke-width="2.5"/>
+    <path d="M-40,-56 L40,-56 L40,14 C40,39 20,56 0,65 C-20,56 -40,39 -40,14 Z"
+          fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="3 3"/>
+    <!-- Stylized Awadhi arch & crown motif -->
+    <path d="M-18,-36 C-18,-44 -10,-48 0,-51 C10,-48 18,-44 18,-36 L18,-10 L-18,-10 Z"
+          fill="none" stroke="#F3E5CE" stroke-width="2"/>
+    <path d="M-8,-10 L-8,-22 C-8,-28 -4,-31 0,-34 C4,-31 8,-28 8,-22 L8,-10"
+          fill="#C9A96E" opacity="0.85"/>
+    <!-- Four-point star crest finial -->
+    <path d="M0,-44 L2,-39 L7,-37 L2,-35 L0,-30 L-2,-35 L-7,-37 L-2,-39 Z" fill="#F3E5CE"/>
+    <!-- Placeholder text -->
+    <text x="0" y="9" text-anchor="middle" fill="#F3E5CE" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.09em">[INSTITUTION]</text>
+    <line x1="-28" y1="16" x2="28" y2="16" stroke="#C9A96E" stroke-width="1.2"/>
+    <text x="0" y="29" text-anchor="middle" fill="#C9A96E" font-family="system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="0.14em">CREST SLOT</text>
+    <text x="0" y="45" text-anchor="middle" fill="#F3E5CE" font-family="system-ui, sans-serif" font-size="7.5" font-weight="600" letter-spacing="0.12em" opacity="0.9">LUCKNOW · 2027</text>
+    <!-- Bottom laurel notches -->
+    <circle cx="0" cy="57" r="2.2" fill="#C9A96E"/>
+    <circle cx="-10" cy="53" r="1.5" fill="#C9A96E"/>
+    <circle cx="10" cy="53" r="1.5" fill="#C9A96E"/>
+  </g>
+</svg>

@@ -3,13 +3,302 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>trishaweb</title>
+  <title>[EVENT NAME] — Coming Soon · 15 March 2027</title>
+  <meta name="description" content="Coming Soon teaser page for [EVENT NAME] in Lucknow on 15 March 2027. Neo-Lucknow scrapbook streetwear aesthetic with placeholder slots and live countdown.">
+  <link rel="stylesheet" href="font.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@600;700&family=Noto+Sans+Devanagari:wght@700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <h1>trishaweb</h1>
+  <!-- Subtle SVG paper/print grain overlay -->
+  <svg class="grain-defs" aria-hidden="true" width="0" height="0">
+    <filter id="paper-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </svg>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Quiet top utility bar clear of the collage -->
+  <header class="topbar">
+    <a class="brand" href="#top" data-slot="brand">[EVENT NAME]</a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#countdown">Timer</a>
+      <a href="#waitlist">Waitlist</a>
+      <a href="#slots">Slots</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Scrapbook Collage Stage -->
+    <section class="hero" aria-label="[EVENT NAME] Coming Soon">
+      <div class="hero-stage">
+
+        <!-- Optional [INSTITUTION / CREST] emblem (upper left) -->
+        <figure class="sticker sticker--crest" data-depth="-0.06" data-slot="crest" id="crest-sticker">
+          <span class="tape tape--crest" aria-hidden="true"></span>
+          <img src="assets/crest-placeholder.svg" alt="[INSTITUTION / CREST] placeholder emblem" width="180" height="210" decoding="async">
+          <figcaption class="slot-hint">[INSTITUTION / CREST]</figcaption>
+        </figure>
+
+        <!-- Rumi Darwaza / Awadhi arches silhouette (mid-upper left) -->
+        <figure class="sticker sticker--arches" data-depth="0.045" data-slot="arches">
+          <img src="assets/rumi-arches.svg" alt="Awadhi gateway arches silhouette cutout" width="360" height="220" decoding="async">
+        </figure>
+
+        <!-- Modern circular pavilion cutout placeholder (upper center-left) -->
+        <figure class="sticker sticker--pavilion" data-depth="0.03" data-slot="venue">
+          <img src="assets/pavilion-placeholder.svg" alt="[VENUE CUTOUT] circular pavilion placeholder" width="260" height="175" decoding="async">
+        </figure>
+
+        <!-- Husainabad clocktower silhouette rising behind wordmark (center-top) -->
+        <figure class="sticker sticker--clocktower" data-depth="-0.05" data-slot="clocktower">
+          <img src="assets/clocktower.svg" alt="Husainabad clocktower silhouette with hands at 3:15" width="180" height="420" decoding="async">
+        </figure>
+
+        <!-- Trilingual Lucknow railway signage (upper center-right) -->
+        <figure class="sticker sticker--sign" data-depth="0.06" data-slot="signage">
+          <img src="assets/sign-trilingual.svg" alt="Trilingual Lucknow sign: लखनऊ, LUCKNOW, لکھنؤ" width="280" height="185" decoding="async">
+        </figure>
+
+        <!-- Heritage monument silhouette placeholder (upper right) -->
+        <figure class="sticker sticker--monument" data-depth="0.035" data-slot="landmark">
+          <img src="assets/monument-placeholder.svg" alt="[LANDMARK SLOT] monument silhouette placeholder" width="210" height="220" decoding="async">
+        </figure>
+
+        <!-- Awadhi kebabs / street food die-cut cutout (lower left) -->
+        <figure class="sticker sticker--kebabs" data-depth="-0.075" data-slot="food">
+          <span class="tape tape--food" aria-hidden="true"></span>
+          <img src="assets/kebabs-cutout.svg" alt="Awadhi seekh kebabs and roomali roti cutout placeholder" width="260" height="280" decoding="async">
+        </figure>
+
+        <!-- Kathak dancer die-cut silhouette (mid right) -->
+        <figure class="sticker sticker--dancer" data-depth="-0.065" data-slot="dancer">
+          <img src="assets/kathak-dancer.svg" alt="Kathak dancer silhouette cutout placeholder" width="210" height="280" decoding="async">
+        </figure>
+
+        <!-- Rotated diamond railway plate "LUCKNOW JN." (lower right) -->
+        <figure class="sticker sticker--plate" data-depth="0.08" data-slot="plate">
+          <img src="assets/plate-lucknow-jn.svg" alt="LUCKNOW JN. diamond railway board tag" width="240" height="240" decoding="async">
+        </figure>
+
+        <!-- Hero centerpiece wordmark (TRISHA-inspired tilted cream + thick maroon sticker border) -->
+        <div class="centerpiece" data-depth="0.015">
+          <h1 class="sr-only">[EVENT NAME] — 15 March 2027</h1>
+
+          <div class="wordmark-wrap" aria-hidden="true" data-slot="title">
+            <svg class="wordmark-svg" viewBox="0 0 920 350" role="presentation" focusable="false">
+              <defs>
+                <filter id="sticker-shadow" x="-12%" y="-18%" width="124%" height="140%">
+                  <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1F1B18" flood-opacity="0.28"/>
+                </filter>
+              </defs>
+              <g filter="url(#sticker-shadow)">
+                <!-- Thick chunky maroon sticker backing silhouette around both stacked lines -->
+                <text x="456" y="168" text-anchor="middle"
+                      class="wm-stroke wm-line-1">[EVENT</text>
+                <text x="458" y="294" text-anchor="middle"
+                      class="wm-stroke wm-line-2">NAME]</text>
+
+                <!-- Cream condensed display fill -->
+                <text x="456" y="168" text-anchor="middle"
+                      class="wm-fill wm-line-1">[EVENT</text>
+                <text x="458" y="294" text-anchor="middle"
+                      class="wm-fill wm-line-2">NAME]</text>
+
+                <!-- Four-point sparkles echoing the TRISHA graphic -->
+                <g class="sparkle sparkle--lg" transform="translate(462,48)">
+                  <path d="M0,-28 C4,-8 8,-4 28,0 C8,4 4,8 0,28 C-4,8 -8,4 -28,0 C-8,-4 -4,-8 0,-28 Z"
+                        fill="#6E1423" stroke="#6E1423" stroke-width="14" stroke-linejoin="round"/>
+                  <path d="M0,-24 C3,-7 7,-3 24,0 C7,3 3,7 0,24 C-3,7 -7,3 -24,0 C-7,-3 -3,-7 0,-24 Z"
+                        fill="#F3E5CE"/>
+                </g>
+
+                <g class="sparkle sparkle--sm" transform="translate(152,256)">
+                  <path d="M0,-18 C3,-5 5,-3 18,0 C5,3 3,5 0,18 C-3,5 -5,3 -18,0 C-5,-3 -3,-5 0,-18 Z"
+                        fill="#6E1423" stroke="#6E1423" stroke-width="11" stroke-linejoin="round"/>
+                  <path d="M0,-15 C2,-4 4,-2 15,0 C4,2 2,4 0,15 C-2,4 -4,2 -15,0 C-4,-2 -2,-4 0,-15 Z"
+                        fill="#F3E5CE"/>
+                </g>
+
+                <g class="sparkle sparkle--md" transform="translate(768,128)">
+                  <path d="M0,-20 C3,-6 6,-3 20,0 C6,3 3,6 0,20 C-3,6 -6,3 -20,0 C-6,-3 -3,-6 0,-20 Z"
+                        fill="#6E1423" stroke="#6E1423" stroke-width="11" stroke-linejoin="round"/>
+                  <path d="M0,-17 C2.5,-5 5,-2.5 17,0 C5,2.5 2.5,5 0,17 C-2.5,5 -5,2.5 -17,0 C-5,-2.5 -2.5,-5 0,-17 Z"
+                        fill="#C9A96E"/>
+                </g>
+              </g>
+            </svg>
+
+            <!-- Matching tilted 15 MARCH 2027 sticker badge -->
+            <div class="date-badge" data-slot="date-badge">
+              <span>15 MARCH 2027</span>
+            </div>
+          </div>
+
+          <p class="hero-note">A neo-Lucknow scrapbook drop arriving <strong>15 March 2027</strong>. Placeholder title, crest, and cutouts ready to swap.</p>
+        </div>
+
+        <!-- Subtle circular postal ink stamp accent -->
+        <div class="ink-stamp" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="108" height="108">
+            <defs>
+              <path id="stamp-top" d="M 60,60 m -40,0 a 40,40 0 1,1 80,0"/>
+              <path id="stamp-bot" d="M 60,60 m 40,0 a 40,40 0 1,1 -80,0"/>
+            </defs>
+            <circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/>
+            <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1.3"/>
+            <text font-family="Figtree, system-ui, sans-serif" font-size="8.2" font-weight="700" letter-spacing="1.8" fill="currentColor">
+              <textPath href="#stamp-top" startOffset="50%" text-anchor="middle">LUCKNOW · UP · INDIA</textPath>
+            </text>
+            <text font-family="Figtree, system-ui, sans-serif" font-size="7.6" font-weight="700" letter-spacing="1.5" fill="currentColor">
+              <textPath href="#stamp-bot" startOffset="50%" text-anchor="middle">COMING SOON · DRAFT</textPath>
+            </text>
+            <text x="60" y="57" text-anchor="middle" font-family="Anybody, system-ui, sans-serif" font-size="14" font-weight="800" fill="currentColor">15 MAR</text>
+            <text x="60" y="72" text-anchor="middle" font-family="Figtree, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="currentColor">2027</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Crisp Coming Soon UI Deck layered below the hero centerpiece without hiding cutouts -->
+      <section class="deck" id="countdown" aria-label="Reverse countdown timer and waitlist">
+        <span class="tape tape--deck-left" aria-hidden="true"></span>
+        <span class="tape tape--deck-right" aria-hidden="true"></span>
+
+        <div class="timer-block">
+          <div class="timer-meta">
+            <span class="timer-label">Reverse timer to 15 March 2027</span>
+            <span class="timer-zone">IST · UTC+05:30</span>
+          </div>
+
+          <div class="timer-grid" id="reverse-timer" role="timer" aria-label="Time remaining until 15 March 2027 midnight IST">
+            <div class="timer-cell">
+              <span class="timer-num" id="t-days">000</span>
+              <span class="timer-unit">Days</span>
+            </div>
+            <span class="timer-sep" aria-hidden="true">:</span>
+            <div class="timer-cell">
+              <span class="timer-num" id="t-hours">00</span>
+              <span class="timer-unit">Hours</span>
+            </div>
+            <span class="timer-sep" aria-hidden="true">:</span>
+            <div class="timer-cell">
+              <span class="timer-num" id="t-mins">00</span>
+              <span class="timer-unit">Minutes</span>
+            </div>
+            <span class="timer-sep" aria-hidden="true">:</span>
+            <div class="timer-cell">
+              <span class="timer-num" id="t-secs">00</span>
+              <span class="timer-unit">Seconds</span>
+            </div>
+          </div>
+
+          <p class="timer-status" id="timer-status" hidden></p>
+        </div>
+
+        <div class="deck-divider" aria-hidden="true"></div>
+
+        <form class="waitlist" id="waitlist" novalidate aria-label="Email or WhatsApp waitlist">
+          <label class="waitlist-label" for="waitlist-input">Get notified first (email or WhatsApp)</label>
+          <div class="waitlist-row">
+            <input
+              id="waitlist-input"
+              name="contact"
+              type="text"
+              inputmode="email"
+              autocomplete="email"
+              placeholder="name@example.com or +91 98765 43210"
+              aria-describedby="waitlist-msg"
+              required
+            >
+            <button class="ts-button" type="submit" id="waitlist-btn">Notify me</button>
+          </div>
+          <p class="waitlist-msg" id="waitlist-msg" role="status" aria-live="polite">
+            Local preview: entries stay saved in this browser until connected to a form backend.
+          </p>
+        </form>
+      </section>
+    </section>
+
+    <!-- Diagonal floral/paisley textile cutout band along the lower edge -->
+    <div class="paisley-divider" aria-hidden="true">
+      <div class="paisley-strip"></div>
+    </div>
+
+    <!-- Compact Scrapbook Slot Sheet so swapping placeholders is effortless -->
+    <section class="slots-sheet" id="slots" aria-labelledby="slots-heading">
+      <div class="slots-inner">
+        <div class="slots-head">
+          <div>
+            <h2 class="ts-title slots-title" id="slots-heading">Placeholder asset sheet</h2>
+            <p class="slots-sub">Replace any SVG cutout in <code>assets/</code> with your final transparent PNG or WebP sticker. Layout keeps its proportions and tilt.</p>
+          </div>
+          <button class="toggle-crest" type="button" id="toggle-crest" aria-pressed="true">
+            Hide optional crest
+          </button>
+        </div>
+
+        <ul class="slot-list">
+          <li>
+            <span class="slot-name">[EVENT NAME]</span>
+            <span class="slot-file">SVG wordmark in <code>index.html</code></span>
+          </li>
+          <li>
+            <span class="slot-name">[INSTITUTION / CREST]</span>
+            <span class="slot-file"><code>assets/crest-placeholder.svg</code> (optional)</span>
+          </li>
+          <li>
+            <span class="slot-name">Awadhi arches</span>
+            <span class="slot-file"><code>assets/rumi-arches.svg</code></span>
+          </li>
+          <li>
+            <span class="slot-name">[VENUE CUTOUT]</span>
+            <span class="slot-file"><code>assets/pavilion-placeholder.svg</code></span>
+          </li>
+          <li>
+            <span class="slot-name">Clocktower</span>
+            <span class="slot-file"><code>assets/clocktower.svg</code> (hands at 3:15)</span>
+          </li>
+          <li>
+            <span class="slot-name">Trilingual sign</span>
+            <span class="slot-file"><code>assets/sign-trilingual.svg</code></span>
+          </li>
+          <li>
+            <span class="slot-name">[LANDMARK SLOT]</span>
+            <span class="slot-file"><code>assets/monument-placeholder.svg</code></span>
+          </li>
+          <li>
+            <span class="slot-name">Awadhi street food</span>
+            <span class="slot-file"><code>assets/kebabs-cutout.svg</code></span>
+          </li>
+          <li>
+            <span class="slot-name">Kathak dancer</span>
+            <span class="slot-file"><code>assets/kathak-dancer.svg</code></span>
+          </li>
+          <li>
+            <span class="slot-name">LUCKNOW JN. plate</span>
+            <span class="slot-file"><code>assets/plate-lucknow-jn.svg</code></span>
+          </li>
+        </ul>
+
+        <div class="event-stub">
+          <span><strong>Date:</strong> 15 March 2027 (00:00 IST)</span>
+          <span><strong>City:</strong> Lucknow, Uttar Pradesh</span>
+          <span><strong>Status:</strong> Coming Soon draft</span>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <span>[EVENT NAME] · Draft teaser for 15 March 2027</span>
+    <span class="footer-links">
+      <a href="OFL.txt">Font license (OFL)</a>
+    </span>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

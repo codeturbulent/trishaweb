@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 220" width="210" height="220" role="img" aria-label="Heritage monument silhouette placeholder">
+  <!-- Thick cream die-cut backing -->
+  <path d="M40,204 L36,118 L54,96 L82,82 L82,42 C82,26 92,16 105,16 C118,16 128,26 128,42 L128,82 L156,96 L174,118 L170,204 Z"
+        fill="#F3E5CE" stroke="#F3E5CE" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Pedestal base -->
+  <rect x="38" y="182" width="134" height="20" rx="2" fill="#C9A96E" stroke="#1F1B18" stroke-width="2.2"/>
+  <rect x="44" y="186" width="122" height="12" fill="#1F1B18"/>
+  <text x="105" y="195" text-anchor="middle" fill="#F3E5CE" font-family="system-ui, sans-serif" font-size="8" font-weight="700" letter-spacing="0.14em">[LANDMARK SLOT]</text>
+  <!-- Monumental plinth seat / armrests -->
+  <path d="M44,182 L44,118 C44,108 54,100 66,100 L144,100 C156,100 166,108 166,118 L166,182 Z"
+        fill="#3A312C" stroke="#1F1B18" stroke-width="2.4"/>
+  <!-- Architectural fluting on armrests -->
+  <g stroke="#C9A96E" stroke-width="1.2" opacity="0.45">
+    <line x1="54" y1="114" x2="54" y2="178"/>
+    <line x1="62" y1="114" x2="62" y2="178"/>
+    <line x1="148" y1="114" x2="148" y2="178"/>
+    <line x1="156" y1="114" x2="156" y2="178"/>
+  </g>
+  <!-- Abstract seated figure silhouette -->
+  <path d="M68,182 L68,144 C68,128 74,112 86,106 L88,82 C78,76 74,64 78,48 C82,30 92,22 105,22 C118,22 128,30 132,48 C136,64 132,76 122,82 L124,106 C136,112 142,128 142,144 L142,182 Z"
+        fill="#1F1B18" stroke="#C9A96E" stroke-width="1.6"/>
+  <!-- Stylized lapel & shoulders highlight -->
+  <path d="M84,96 L105,126 L126,96" fill="none" stroke="#C9A96E" stroke-width="2.2" opacity="0.7"/>
+  <circle cx="105" cy="52" r="14" fill="#2E2622" stroke="#C9A96E" stroke-width="1.2" opacity="0.6"/>
+  <!-- Subtle halftone accent dots -->
+  <g fill="#F3E5CE" opacity="0.22">
+    <circle cx="88" cy="148" r="1.5"/>
+    <circle cx="96" cy="148" r="1.5"/>
+    <circle cx="104" cy="148" r="1.5"/>
+    <circle cx="112" cy="148" r="1.5"/>
+    <circle cx="120" cy="148" r="1.5"/>
+    <circle cx="92" cy="156" r="1.5"/>
+    <circle cx="100" cy="156" r="1.5"/>
+    <circle cx="108" cy="156" r="1.5"/>
+    <circle cx="116" cy="156" r="1.5"/>
+  </g>
+</svg>
