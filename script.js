@@ -1,4 +1,4 @@
-// [EVENT NAME] — Coming Soon interactions
+// Trisha — Coming Soon interactions
 // Target: 15 March 2027, 00:00:00 IST (UTC+05:30)
 
 (() => {

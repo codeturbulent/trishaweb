@@ -1,5 +1,5 @@
 /* ==========================================================================
-   [EVENT NAME] — Neo-Lucknow Scrapbook Streetwear Teaser
+   Trisha — Neo-Lucknow Scrapbook Streetwear Teaser
    Palette: Cream (#F3E5CE), Antique Gold (#C9A96E), Deep Maroon (#6E1423),
             Charcoal Ink (#1F1B18)
    Typography: Self-hosted Anybody (display) + Figtree (UI) via font.css
@@ -379,27 +379,19 @@ body {
   overflow: visible;
 }
 
-.wm-line-1,
-.wm-line-2 {
+.wm-single {
   font-family: var(--font-display);
-  font-weight: 880;
-  font-stretch: 72%;
-  letter-spacing: -0.02em;
+  font-size: 256px;
+  font-weight: 900;
+  font-stretch: 66%;
+  letter-spacing: -0.025em;
   text-transform: uppercase;
-}
-
-.wm-line-1 {
-  font-size: 162px;
-}
-
-.wm-line-2 {
-  font-size: 166px;
 }
 
 .wm-stroke {
   fill: var(--maroon);
   stroke: var(--maroon);
-  stroke-width: 42px;
+  stroke-width: 54px;
   stroke-linejoin: round;
   paint-order: stroke fill;
 }
